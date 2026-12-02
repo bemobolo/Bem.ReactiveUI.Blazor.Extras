@@ -15,6 +15,7 @@ using DynamicData;
 using DynamicData.Binding;
 using Microsoft.Extensions.DependencyInjection;
 using ReactiveUI;
+using ReactiveUI.Binding;
 using ReactiveUI.SourceGenerators;
 using PrimitivesLinq = ReactiveUI.Primitives.LinqExtensions;
 
